@@ -1,0 +1,8 @@
+{
+  "name": "AI Logo Maker | AiToolsE",
+  "description": "Create and download clean business logos from your brand name, style preset, and colour palette with instant vector SVG concepts and 1024px PNG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
